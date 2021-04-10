@@ -1,7 +1,8 @@
 UX/ UI Designs
 
 Designs:
-<img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Blue%20Design.png" width="800" height="500">
+
+<img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Blue%20Design.png" width="900" height="500">
 
 Application Preview:
 

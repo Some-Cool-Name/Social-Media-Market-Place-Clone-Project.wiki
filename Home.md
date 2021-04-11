@@ -4,3 +4,9 @@ Welcome to the Social-Media-Market-Place-Clone-Project wiki!
 
 # Description:
 [App Name] is a social platform that recommends other user profiles within close proximity of a user, and allows the user to anonymously swipe to like or dislike other profiles based on their photos, a bio, and interests. Once two users have "matched", they can interact with each other. 
+
+# Sprint 1:
+A user can sign up via the registration page.
+After that, the user will be taken to the profile page where they can view their account details.
+Existing users can log in and they will be taken to the profile page upon logging in.
+

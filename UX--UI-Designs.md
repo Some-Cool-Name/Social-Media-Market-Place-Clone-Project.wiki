@@ -1,4 +1,4 @@
-UX/ UI Designs
+![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Blue%20Design.png)UX/ UI Designs
 
 Sketch Design:
 

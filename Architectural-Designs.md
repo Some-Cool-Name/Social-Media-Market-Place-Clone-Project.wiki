@@ -1,5 +1,11 @@
 Contains the view diagrams
 
+## Use Case Diagram
+
+Describes a list of actions or event steps that describe the interaction between the role and a system to achieve a goal.
+
+![WhatsApp Image 2021-04-11 at 16 03 37](https://user-images.githubusercontent.com/65238369/114313592-5c3c7e00-9af7-11eb-839e-d4f8361a9b6d.jpeg)
+
 ## Physical View ( Deployment Diagrams)
 
 This shows the physical parts involved in our application.
@@ -18,11 +24,7 @@ The describes classes below are independent of each other.
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 
 
-![WhatsApp Image 2021-04-11 at 19 48 00](https://user-images.githubusercontent.com/65238369/114315495-84c87600-9aff-11eb-98df-75387ef84aa3.jpeg)
+![WhatsApp Image 2021-04-11 at 23 15 06](https://user-images.githubusercontent.com/65238369/114321812-1397bb80-9b1d-11eb-99b3-f254eb6b2f8f.jpeg)
 
-## Use Case Diagram
 
-Describes a list of actions or event steps that describe the interaction between the role and a system to achieve a goal.
-
-![WhatsApp Image 2021-04-11 at 16 03 37](https://user-images.githubusercontent.com/65238369/114313592-5c3c7e00-9af7-11eb-839e-d4f8361a9b6d.jpeg)
 

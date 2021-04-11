@@ -2,22 +2,14 @@
 ![Screenshot from 2021-04-11 18-18-51](https://user-images.githubusercontent.com/65238369/114312831-5abd8680-9af4-11eb-8bf9-52c7bbeea248.png)
 
 Whatsapp Scrum:
-2021/03/28, 20:06 - Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them. Tap to learn more.
-2021/03/28, 20:06 - You created group "Daily Scrum"
-2021/03/28, 20:07 - +27 65 294 3429 joined using this group's invite link
-2021/03/28, 20:07 - +27 78 964 9422 joined using this group's invite link
-2021/03/28, 20:12 - +27 67 285 4438 joined using this group's invite link
-2021/03/28, 20:13 - Melissa joined using this group's invite link
-2021/03/28, 20:23 - +27 60 668 1799 joined using this group's invite link
-2021/03/28, 22:03 - +27 66 187 1280 joined using this group's invite link
-2021/03/28, 22:03 - +27 66 187 1280: Melissa please add a nice cover photo there😅
-2021/03/28, 22:04 - Melissa: You know i will😊😊
-2021/03/28, 22:05 - Melissa changed this group's icon
-2021/03/28, 22:07 - +27 66 187 1280: <Media omitted>
 2021/03/30, 20:02 - Melissa: Thando wake up✨
+
 2021/03/30, 20:02 - +27 66 187 1280: I'm up and I thought it was morning I was panicking😂😂
+
 2021/03/30, 20:03 - Melissa: Lol😂😂wa bona
+
 2021/03/30, 20:05 - +27 66 187 1280: Okay hi guys welcome to our first daily scrum meeting, this one will be combined with the sprint planning meeting as discussed.
+
 Here we are going to talk about what we've done towards the project on a particular day, what we'll do the following day and what problems we encountered along the process. Then we'll further discuss other things at hand for about 15 minutes or so per day during the week.
 2021/03/30, 20:05 - +27 67 285 4438: This message was deleted
 2021/03/30, 20:07 - +27 66 187 1280: Vhugala had asked us what our strength are earlier on, @27656463026 and @27711792335  said the ui/ux  which is basically frontend

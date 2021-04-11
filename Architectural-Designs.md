@@ -18,7 +18,7 @@ The describes classes below are independent of each other.
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 
 
-![WhatsApp Image 2021-04-11 at 17 29 36](https://user-images.githubusercontent.com/65238369/114313795-4e3b2d00-9af8-11eb-8321-790025973337.jpeg)
+![WhatsApp Image 2021-04-11 at 19 48 00](https://user-images.githubusercontent.com/65238369/114315495-84c87600-9aff-11eb-98df-75387ef84aa3.jpeg)
 
 ## Use Case Diagram
 

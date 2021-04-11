@@ -16,6 +16,10 @@ The describes classes below are independent of each other.
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 
 
+## Deployment Diagram
+
+Shows the execution architecture for the system
+
 ![WhatsApp Image 2021-04-11 at 17 29 36](https://user-images.githubusercontent.com/65238369/114313795-4e3b2d00-9af8-11eb-8321-790025973337.jpeg)
 
 ## Use Case Diagram

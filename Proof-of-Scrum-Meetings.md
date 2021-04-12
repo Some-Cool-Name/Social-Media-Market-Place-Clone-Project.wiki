@@ -14,6 +14,9 @@ Here we are going to talk about what we've done towards the project on a particu
 
 2021/03/30, 20:07 - +27 66 187 1280: Vhugala had asked us what our strength are earlier on, @27656463026 and @27711792335  said the ui/ux  which is basically frontend
 
+## Sprint 1 Sprint Review Meeting
+
+![Screenshot from 2021-04-12 14-36-49](https://user-images.githubusercontent.com/65238369/114395431-a3c91580-9b9c-11eb-9b4a-efbcfe6dfbab.png)
 2021/03/30, 20:07 - +27 67 285 4438: Can we please talk about our roles so that we can say what we plan do tomorrow
 
 2021/03/30, 20:08 - Melissa changed this group's icon

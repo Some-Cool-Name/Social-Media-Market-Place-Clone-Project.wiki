@@ -7,7 +7,7 @@ localhost: 127.0.0.1
 <br/>
 username : s1851427
 <br/>
-userpass : 
+userpass : 78714377
 <br/>
 database : d1851427
 <br/>
@@ -42,18 +42,18 @@ $_REQUEST['bio'] : new updated bio
 
 <br/>
 <br/>
-what it returns: Json array object.
+what it returns: JSON array object.
 
+_[{message:value}]_
 <br/>
+if successfully updated then it returns
 <br/>
-[{message:value}]
+_[{message: "success"}]_
 <br/>
-if success
-[{message: "success"}]
+if failed to update, then it returns
 <br/>
-if failure
-<br/>
-[{message: "update failed"}]
+_[{message: "update failed"}]_
+
 <br/>
 [{message: "some fields are empty"}]
 <br/>

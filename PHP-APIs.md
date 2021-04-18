@@ -53,9 +53,10 @@ _[{message: "success"}]_
 if failed to update, then it returns
 <br/>
 _[{message: "update failed"}]_
-
+- if the query failed to update for some reason, eg, no details were changed, 
 <br/>
-[{message: "some fields are empty"}]
+_[{message: "some fields are empty"}]_
+one of the keys is not set.
 <br/>
 <br/>
 

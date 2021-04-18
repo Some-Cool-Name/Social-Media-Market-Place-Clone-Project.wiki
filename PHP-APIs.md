@@ -10,14 +10,15 @@ database : d1851427
 
 ## db_connection.php
 if connection is successful it will return successful connection.
-if connection is unsuccessful, it will return message "failed to connect".
+<br/>if connection is unsuccessful, it will return message "failed to connect".
 
 
 ## WDAUpdateProfile.php
-description: used to update a user's profile details, it updates the tables User_Accounts and Descriptions.
+**description**: used to update a user's profile details, it updates the tables **User_Accounts** and **Descriptions**.
 currently, we do not update the user's email.
 
-parameter keys:
+**parameter keys:**
+<br/>
 $_REQUEST['useremail'] : email of user whose details you want to update.
 <br/>
 $_REQUEST['fullname'] : new updated fullname
@@ -32,10 +33,15 @@ $_REQUEST['bio'] : new updated bio
 <br/>
 **Use** : gateway/WDAUpdateProfile.php
 <br/>
+<br/>
 **example** : https://lamp.ms.wits.ac.za/home/s1851427/WDAUpdateProfile.php?useremail=kagiso@gmail.com&fullname=joss&birthday=13-02-1998&gender=male&sexuality=female&bio=I%20am%20sad%20little%20man
 
+<br/>
+<br/>
 what it returns: Json array object.
 
+<br/>
+<br/>
 [{message:value}]
 <br/>
 if success
@@ -46,6 +52,7 @@ if failure
 [{message: "update failed"}]
 <br/>
 [{message: "some fields are empty"}]
+<br/>
 <br/>
 
 `SQL Query : "UPDATE User_Accounts, Description SET `

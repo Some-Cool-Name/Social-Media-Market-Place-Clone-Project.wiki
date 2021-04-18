@@ -18,24 +18,40 @@ description: used to update a user's profile details, it updates the tables User
 currently, we do not update the user's email.
 
 parameter keys:
-$_REQUEST['useremail'] :
-$_REQUEST['fullname'] :
-$_REQUEST['birthday'] :
-$_REQUEST['gender'] :
-$_REQUEST['sexuality'] :
-$_REQUEST['bio'] :
-
-Use : gateway/WDAUpdateProfile.php
-example : https://lamp.ms.wits.ac.za/home/s1851427/WDAUpdateProfile.php?useremail=kagiso@gmail.com&fullname=joss&birthday=13-02-1998&gender=male&sexuality=female&bio=I%20am%20sad%20little%20man
+$_REQUEST['useremail'] : email of user whose details you want to update.
+</br>
+$_REQUEST['fullname'] : new updated fullname
+</br>
+$_REQUEST['birthday'] : new updated birthday
+</br>
+$_REQUEST['gender'] : new updated gender
+</br>
+$_REQUEST['sexuality'] : new updates sexuality/ attracted to
+</br>
+$_REQUEST['bio'] : new updated bio
+</br>
+**Use** : gateway/WDAUpdateProfile.php
+</br>
+**example** : https://lamp.ms.wits.ac.za/home/s1851427/WDAUpdateProfile.php?useremail=kagiso@gmail.com&fullname=joss&birthday=13-02-1998&gender=male&sexuality=female&bio=I%20am%20sad%20little%20man
 
 what it returns: Json array object.
 
 [{message:value}]
+</br>
+if success
+[{message: "success"}]
+</br>
+if failure
+</br>
+[{message: "update failed"}]
+</br>
+[{message: "some fields are empty"}]
+</br>
 
-Query : "UPDATE User_Accounts, Description
-  SET User_Accounts.Full_Name = '$fullname',
-  User_Accounts.Birthday = '$birthday',
-  User_Accounts.Gender = '$gender',
-  User_Accounts.Sexuality = '$sexuality',
-  Description.Bio = '$bio'
-  WHERE User_Accounts.E_mail='$useremail' AND Description.E_mail='$useremail'"; 
+`Query : "UPDATE User_Accounts, Description SET `
+`User_Accounts.Full_Name = '$fullname',`
+`User_Accounts.Birthday = '$birthday',`
+  `User_Accounts.Gender = '$gender',`
+  `User_Accounts.Sexuality = '$sexuality',`
+  `Description.Bio = '$bio'`
+  `WHERE User_Accounts.E_mail='$useremail' AND Description.E_mail='$useremail'"; `

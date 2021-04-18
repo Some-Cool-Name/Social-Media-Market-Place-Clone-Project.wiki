@@ -4,9 +4,13 @@ This is the base path we use to access all our scripts.
 
 ## HOST DETAILS
 localhost: 127.0.0.1
+<br/>
 username : s1851427
-userpass : 78714377
+<br/>
+userpass : 
+<br/>
 database : d1851427
+<br/>
 
 ## db_connection.php
 if connection is successful it will return successful connection.

@@ -20,5 +20,7 @@ View Profile
 Runs on Android Only
 
 ## Target Market
-* People above the age of 18
-* Single People
+Single People above the age of 18
+
+## Restrictions
+Users must be at least 18 years of age

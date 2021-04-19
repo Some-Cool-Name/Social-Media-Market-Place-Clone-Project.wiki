@@ -1,5 +1,5 @@
 
-## Api Gateway :  https://lamp.ms.wits.ac.za/home/s1851427
+## Base Route :  https://lamp.ms.wits.ac.za/home/s1851427
 This is the base path we use to access all our scripts.
 
 ## HOST DETAILS
@@ -35,7 +35,7 @@ $_REQUEST['sexuality'] : new updates sexuality/ attracted to
 <br/>
 $_REQUEST['bio'] : new updated bio
 <br/>
-**Use** : gateway/WDAUpdateProfile.php
+**Use** : baseroute/WDAUpdateProfile.php
 <br/>
 <br/>
 **example** : https://lamp.ms.wits.ac.za/home/s1851427/WDAUpdateProfile.php?useremail=kagiso@gmail.com&fullname=joss&birthday=13-02-1998&gender=male&sexuality=female&bio=I%20am%20sad%20little%20man

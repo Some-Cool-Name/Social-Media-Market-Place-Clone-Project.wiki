@@ -19,3 +19,7 @@ Application Preview:
 <img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/3.png" width="200" height="400">
 <img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/4.png" width="200" height="400">
 <img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/5.png" width="200" height="400">
+
+## Feed Images:
+
+![Screenshot (6)](https://user-images.githubusercontent.com/76457753/115287726-e5cff980-a150-11eb-8be9-a3b046021471.png)

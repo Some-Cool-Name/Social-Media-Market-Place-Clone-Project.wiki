@@ -10,6 +10,11 @@ A user can sign up via the registration page.
 After that, the user will be taken to the profile page where they can view their account details.
 Existing users can log in and they will be taken to the profile page upon logging in.
 
+# Sprint 2:
+A user is able to browse through other profiles of users on the feed.
+A user is able to edit their profile and logout via the settings page.
+
+
 ## Features:
 Sign in
 Sign up: Upload Demography Info

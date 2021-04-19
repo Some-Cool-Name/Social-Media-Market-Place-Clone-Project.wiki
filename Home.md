@@ -20,5 +20,5 @@ View Profile
 Runs on Android Only
 
 ## Target Market
-People above the age of 16
-Single People
+* People above the age of 18
+* Single People

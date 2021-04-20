@@ -4,6 +4,6 @@ A user is able to edit their profile and logout via the settings page.
 
 
 ## Features:
-Feed
-Edit Profile
-Settings
+* Feed
+* Edit Profile
+* Settings

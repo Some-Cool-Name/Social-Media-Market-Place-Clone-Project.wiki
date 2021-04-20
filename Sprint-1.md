@@ -5,6 +5,8 @@ Existing users can log in and they will be taken to the profile page upon loggin
 
 ## Features:
 * Sign in
-* Sign up: >  Upload Demography Info
-         * Upload Profile Picture and Bio
-         * View Profile
+
+### Sign up: 
+* Upload Demography Info
+* Upload Profile Picture and Bio
+* View Profile

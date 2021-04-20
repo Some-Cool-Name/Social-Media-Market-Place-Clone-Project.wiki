@@ -1,5 +1,3 @@
-## UX/ UI Designs
-
 ## Sketch Design:
 
 <img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Sketch.jpg" width="888" height="500">
@@ -23,4 +21,6 @@
 ## Feed Images:
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/76457753/115287726-e5cff980-a150-11eb-8be9-a3b046021471.png)
+
+## Edit Profile and Settings
 <img src="https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/6.png" width="888" height="500">

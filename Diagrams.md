@@ -20,6 +20,11 @@ The describes classes below are independent of each other.
 
 ![ClassDiagrams](https://user-images.githubusercontent.com/65238369/114300494-d69ddb80-9ac0-11eb-819c-f93e7ac3305a.png)
 
+## Logical View - (State Diagram)
+Describes the different types of states in which the app can be in.
+
+![State Diagram](https://user-images.githubusercontent.com/62842797/116823771-bc6a9100-ab86-11eb-9907-92a243119c08.png)
+
 ## Process View ( Process flow Diagrams )
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 

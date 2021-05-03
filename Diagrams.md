@@ -31,5 +31,7 @@ These diagrams show us how the process followed by our system to complete a cert
 
 ![WhatsApp Image 2021-04-11 at 23 15 06](https://user-images.githubusercontent.com/65238369/114321812-1397bb80-9b1d-11eb-99b3-f254eb6b2f8f.jpeg)
 
+![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/sequence%20diagram.png)
+
 
 

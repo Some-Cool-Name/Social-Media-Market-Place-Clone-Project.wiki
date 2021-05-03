@@ -4,7 +4,7 @@ Contains the view diagrams
 
 Describes a list of actions or event steps that describe the interaction between the role and a system to achieve a goal.
 
-![WhatsApp Image 2021-04-11 at 16 03 37](https://user-images.githubusercontent.com/65238369/114313592-5c3c7e00-9af7-11eb-839e-d4f8361a9b6d.jpeg)
+![Use Case Diagram](https://user-images.githubusercontent.com/65238369/116912427-7d9d0f80-ac48-11eb-86a7-4c6ceacefb79.png)
 
 ## Physical View ( Deployment Diagrams)
 

@@ -10,7 +10,7 @@ Describes a list of actions or event steps that describe the interaction between
 
 This shows the physical parts involved in our application.
 
-![WhatsApp Image 2021-04-11 at 16 24 44](https://user-images.githubusercontent.com/65238369/114313959-010b8b00-9af9-11eb-9a69-4dc96d6921ae.jpeg)
+![Deployment Diagram (1)](https://user-images.githubusercontent.com/81512981/117530954-4760e680-afe0-11eb-8461-1c7c148ef95c.png)
 
 
 ## Logical View ( Class Diagrams)
@@ -34,9 +34,6 @@ These diagrams show us how the process followed by our system to complete a cert
 ## Sequence Diagram 
 A sequence diagram describes how, and in what order a group of objects works together. 
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/sequence%20diagram.png)
-
-## Deployment Diagram
-![Deployment Diagram (1)](https://user-images.githubusercontent.com/81512981/117530954-4760e680-afe0-11eb-8461-1c7c148ef95c.png)
 
 ## Component Diagram
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)

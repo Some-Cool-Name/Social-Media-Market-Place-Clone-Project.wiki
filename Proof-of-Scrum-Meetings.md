@@ -5,6 +5,7 @@
 ## Sprint 1 Sprint Review Meeting
 
 ![Screenshot from 2021-04-12 14-36-49](https://user-images.githubusercontent.com/65238369/114395431-a3c91580-9b9c-11eb-9b4a-efbcfe6dfbab.png)
+<br/>
 
 ## Sprint 2 Sprint Review Meeting
 

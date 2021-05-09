@@ -38,3 +38,6 @@ A sequence diagram describes how, and in what order a group of objects works tog
 ## Deployment Diagram
 ![Deployment Diagram (1)](https://user-images.githubusercontent.com/81512981/117530954-4760e680-afe0-11eb-8461-1c7c148ef95c.png)
 
+## Component Diagram
+![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
+

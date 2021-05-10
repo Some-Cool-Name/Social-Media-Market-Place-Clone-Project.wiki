@@ -28,3 +28,7 @@
 
 ![sprint2meet_2](https://user-images.githubusercontent.com/65238369/117663975-85593880-b1a1-11eb-9de6-a4c0fcddcd83.png)
 
+## Sprint 2 Project Demo Feedback
+
+![ProjectReview](https://user-images.githubusercontent.com/65238369/117665040-ba19bf80-b1a2-11eb-870a-f08d9cd10161.png)
+

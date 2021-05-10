@@ -38,3 +38,5 @@ A sequence diagram describes how, and in what order a group of objects works tog
 ## Component Diagram
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
 
+## Activity Diagram
+![Untitled Diagram (6)](https://user-images.githubusercontent.com/81512981/117627898-df91d380-b178-11eb-9916-0aa41792857b.png)

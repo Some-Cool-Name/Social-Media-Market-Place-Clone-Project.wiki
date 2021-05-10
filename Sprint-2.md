@@ -7,3 +7,4 @@ A user is able to edit their profile and logout via the settings page.
 * Feed
 * Edit Profile
 * Settings
+* Logout

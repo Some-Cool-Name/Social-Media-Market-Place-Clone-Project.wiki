@@ -15,12 +15,6 @@
 <br/>
 <br/>
 
-## Sprint 2 Sprint Review Meeting
-<br/>
-
-![Screenshot from 2021-04-11 18-18-51](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Screenshot%20(247).png)  
-
-
 ## Sprint 2 Meetings
 
 

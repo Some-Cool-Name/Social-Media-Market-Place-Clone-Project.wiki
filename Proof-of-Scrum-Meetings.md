@@ -1,3 +1,5 @@
+## Sprint 1 Meetings
+
 ![Screenshot from 2021-04-11 18-18-30](https://user-images.githubusercontent.com/65238369/114312819-51ccb500-9af4-11eb-90c6-e93837aaedf9.png)  
 ![Screenshot from 2021-04-11 18-18-51](https://user-images.githubusercontent.com/65238369/114312831-5abd8680-9af4-11eb-8bf9-52c7bbeea248.png)  
 ![Screenshot from 2021-04-11 18-18-51](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Screenshot%20(247).png)
@@ -17,4 +19,9 @@
 <br/>
 
 ![Screenshot from 2021-04-11 18-18-51](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/Screenshot%20(247).png)  
+
+
+## Sprint 2 Meetings
+
+
 

@@ -24,4 +24,7 @@
 ## Sprint 2 Meetings
 
 
+![sprint2meet_](https://user-images.githubusercontent.com/65238369/117663950-7d00fd80-b1a1-11eb-9f48-700da57b0fbd.png)
+
+![sprint2meet_2](https://user-images.githubusercontent.com/65238369/117663975-85593880-b1a1-11eb-9de6-a4c0fcddcd83.png)
 

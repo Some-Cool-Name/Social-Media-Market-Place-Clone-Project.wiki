@@ -7,7 +7,7 @@ A user is able to:
 * View other profiles
 
 
-Replace buttons with swiping gestures. 
+Replace buttons with swiping gestures.  
 Implements an algorithm for suggesting profiles.
 
 

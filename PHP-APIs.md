@@ -70,12 +70,11 @@ one of the keys is not set.
   `WHERE User_Accounts.E_mail='$useremail' AND Description.E_mail='$useremail'"; `
 
 <br/>
+
 ## WDAgetMatches.php ( Used in App Match Page)
 **description**: 
-
 <br/>
 used to get the users that our logged_in user has matched with and the number of people that have liked logged_in user's profile.
-
 <br/>
 **Parameters**:
 <br/>
@@ -85,18 +84,16 @@ $_REQUEST['username'] : email of user whose matches and likes you want to get.
 **Returns**:
 <br/>
 JSON Object of format :
-
-<br/>
-`{
- success : 1 | 0,
- count : numeric,
- matchedWith : [{
-    Full_Name:"" , ...
-},{
-Full_Name:"" , ...
- }, ...
- ]
-}`
+`{`
+ `success : 1 | 0,`
+ `count : numeric,`
+ `matchedWith : [{`
+    `Full_Name:"" , ...`
+`},{`
+`Full_Name:"" , ...`
+ `}, ...`
+ `]`
+`}`
 <br/>
 **sample use**:
 
@@ -110,9 +107,9 @@ https://lamp.ms.wits.ac.za/home/s1851427/WDAgetMatches.php?username=sam@gmail.co
 **sample output**:
 
 <br/>
-`{"success":"1",
-   "count":3,
-   "matchedWith":[{"Full_Name":"demo","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1993","E_mail":"demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629571\/fcanjezu1uikmbwf58ta.jpg","bio":"demo"},{"Full_Name":"Vhugala Mudau","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1995","E_mail":"demo demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629797\/fctkm5vzd2hyqzdqmyyt.jpg","bio":"this is the change"}]}`
+`{"success":"1",`
+   `"count":3,`
+   `"matchedWith":[{"Full_Name":"demo","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1993","E_mail":"demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629571\/fcanjezu1uikmbwf58ta.jpg","bio":"demo"},{"Full_Name":"Vhugala Mudau","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1995","E_mail":"demo demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629797\/fctkm5vzd2hyqzdqmyyt.jpg","bio":"this is the change"}]}`
 <br/>
 
 ## WDAgetFeed.php ( Used in App Feed Page)

@@ -84,45 +84,38 @@ $_REQUEST['username'] : email of user whose matches and likes you want to get.
 **Returns**:
 <br/>
 JSON Object of format :
-`{`
- `success : 1 | 0,`
- `count : numeric,`
- `matchedWith : [{`
-    `Full_Name:"" , ...`
-`},{`
-`Full_Name:"" , ...`
- `}, ...`
- `]`
-`}`
+`{
+    success : 1 | 0,
+    count : numeric,
+    matchedWith : [
+      {
+        Full_Name:"" , ...
+      },
+      {
+        Full_Name:"" , ...
+      }, ...
+    ]
+}`
 <br/>
 **sample use**:
-
 <br/>
 run url in browser
-
 <br/>
 https://lamp.ms.wits.ac.za/home/s1851427/WDAgetMatches.php?username=sam@gmail.com.
-
 <br/>
 **sample output**:
-
 <br/>
 `{"success":"1",`
    `"count":3,`
    `"matchedWith":[{"Full_Name":"demo","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1993","E_mail":"demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629571\/fcanjezu1uikmbwf58ta.jpg","bio":"demo"},{"Full_Name":"Vhugala Mudau","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1995","E_mail":"demo demo","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620629797\/fctkm5vzd2hyqzdqmyyt.jpg","bio":"this is the change"}]}`
 <br/>
-
 ## WDAgetFeed.php ( Used in App Feed Page)
-
-<br/>
-**description**: used to get the profiles of users that our logged_in user may have interest in.
-
+**Description**: used to get the profiles of users that our logged_in user may have interest in.
 <br/>
 **Parameters**:
 <br/>
 $_REQUEST['username'] : email of user logged_in user
 <br/>
-
 **Returns**:
 <br/>
 JSON Object of format :
@@ -130,39 +123,28 @@ JSON Object of format :
  feedProfiles: [{ Full_Name:"" , ... }, {Full_Name:"" , ...}]
 }`
 <br/>
-**sample use**:
-
+**Sample use**:
 <br/>
 run url in browser
-
 <br/>
 https://lamp.ms.wits.ac.za/home/s1851427/WDAgetFeed.php?username=sam@gmail.com
-
 <br/>
-**sample output**:
-
+**Sample output**:
 <br/>
 `{"feedProfiles":[{"Full_Name":"Vhugala Mudau","Gender":"Male","Sexuality":"Female","Birthday":"07-05-1999","E_mail":"fg","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620389165\/lzdmvm8hckgepvypezfr.jpg","Bio":"aa"},{"Full_Name":"boogie","Gender":"Male","Sexuality":"Female","Birthday":"07-05-2002","E_mail":"boogs","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620387899\/losjwvvduyniz8ghmj0t.jpg","Bio":"tesyt"},{"Full_Name":"datumza","Gender":"Male","Sexuality":"Female","Birthday":"20-04-1920","E_mail":"datumza2@gmail.com","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620634650\/z7gdooqyec2fvtngbpsz.jpg","Bio":"changed bio\n"},{"Full_Name":"Datumza","Gender":"Male","Sexuality":"Female","Birthday":"10-05-1995","E_mail":"datumza3@gmail.com","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620634725\/rwf2fxjyoyvqjkodwiqg.jpg","Bio":"Some random text"},{"Full_Name":"ggg","Gender":"Male","Sexuality":"Female","Birthday":"07-05-2003","E_mail":"gg","Location":"Braamfontein","Profile_Picture":"https:\/\/res.cloudinary.com\/dkctv74ue\/image\/upload\/v1620388611\/lpqzv8dn8uakeb8nrmjp.jpg","Bio":"g"}]}`
 <br/>
 
-
 ## WDARejectUser.php ( Used in App Feed Page to reject a user or for swipe left)
-
-<br/>
-**description**: 
-
+**Description**: 
 <br/>
 used to store the users that logged_in user has rejected.
-
 <br/>
 **Parameters**:
 <br/>
 $_REQUEST['rejectorUsername'] : email of logged_in user
-
 <br/>
 $_REQUEST['rejecteeUsername'] : email of user in feed that we reject or swipe left on.
 <br/>
-
 **Returns**:
 <br/>
 JSON Object of format :
@@ -171,17 +153,13 @@ JSON Object of format :
  error : [{error description},{error description}]
 }`
 <br/>
-**sample use**:
-
+**Sample use**:
 <br/>
 run url in browser
-
 <br/>
 https://lamp.ms.wits.ac.za/home/s1851427/WDARejectUser.php?rejectorUsername=datumza2@gmail.com&rejecteeUsername=datumza3@gmail.com
-
 <br/>
-**sample output**:
-
+**Sample output**:
 <br/>
 if it worked without any errors
 <br/>
@@ -193,7 +171,7 @@ if it worked without any errors
 <br/>
 
 ## WDALikeUser.php ( Used in App Feed Page to like a user or for swipe right)
-**description**: 
+**Description**: 
 <br/>
 used to store the users that logged_in user has liked, it also checks if the person you like has liked you, if so, then it will add them in match.
 <br/>
@@ -206,24 +184,20 @@ $_REQUEST['likeeUsername'] : email of user in feed that we like or swipe right o
 
 **Returns**:
 <br/>
-
 JSON Object of format :
 `{
  success: 1|0,
  error : [{error description},{error description}]
 }`
 <br/>
-
 <br/>
-**sample use**:
-
+**Sample use**:
 <br/>
 run url in browser
-
 <br/>
 https://lamp.ms.wits.ac.za/home/s1851427/WDALikeUser.php/?likerUsername=fg&likeeUsername=gg
-**sample output**:
-
+<br/>
+**Sample output**:
 <br/>
 if it worked without any errors
 <br/>

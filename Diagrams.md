@@ -4,13 +4,13 @@ Contains the view diagrams
 
 Describes a list of actions or event steps that describe the interaction between the role and a system to achieve a goal.
 
-![UseCaseDiagram](https://user-images.githubusercontent.com/65238369/118029263-49220580-b364-11eb-8e6d-57b3c1c52143.png)
+![Use Case Diagram(1)](https://user-images.githubusercontent.com/65238369/119253846-5edcc980-bbb3-11eb-98cc-825f16655748.png)
 
 ## Physical View ( Deployment Diagrams)
 
 This shows the physical parts involved in our application.
 
-![Deployment Diagram (1)](https://user-images.githubusercontent.com/81512981/117530954-4760e680-afe0-11eb-8461-1c7c148ef95c.png)
+![Deployement Diagram](https://user-images.githubusercontent.com/65238369/119253840-5d130600-bbb3-11eb-8d20-ed2ef1806000.png)
 
 
 ## Logical View ( Class Diagrams)

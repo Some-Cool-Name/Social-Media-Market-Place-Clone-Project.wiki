@@ -20,9 +20,12 @@
 
 ![sprint2meet_](https://user-images.githubusercontent.com/65238369/117663950-7d00fd80-b1a1-11eb-9f48-700da57b0fbd.png)
 
-![sprint2meet_2](https://user-images.githubusercontent.com/65238369/117663975-85593880-b1a1-11eb-9de6-a4c0fcddcd83.png)
+![sprint2meet_2](https://user-images.githubusercontent.com/65238369/117663975-85593880-b1a1-11eb-9de6-a4c0fcddcd83.png)  
 
-## Sprint 2 Project Demo Feedback
+## Sprint 3 Meetings  
+![sprint3meet_](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/s3.png)  
 
-![ProjectReview](https://user-images.githubusercontent.com/65238369/117665040-ba19bf80-b1a2-11eb-870a-f08d9cd10161.png)
+## Sprint 2 Project Demo Feedback  
+![ProjectReview](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/s3a.png)
+
 

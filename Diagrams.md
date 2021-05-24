@@ -25,7 +25,7 @@ Describes the different types of states in which the app can be in.
 
 ![State Diagram](https://user-images.githubusercontent.com/65238369/119255584-e549d900-bbbc-11eb-9db0-fa65a11d77f1.png)
 
-## Process View ( Process flow Diagrams )
+## Process View ( Activity Diagram )
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 
 
@@ -38,5 +38,3 @@ A sequence diagram describes how, and in what order a group of objects works tog
 ## Component Diagram
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
 
-## Activity Diagram
-![Untitled Diagram (6)](https://user-images.githubusercontent.com/81512981/117627898-df91d380-b178-11eb-9916-0aa41792857b.png)

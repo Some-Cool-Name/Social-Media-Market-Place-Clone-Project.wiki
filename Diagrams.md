@@ -35,6 +35,6 @@ These diagrams show us how the process followed by our system to complete a cert
 A sequence diagram describes how, and in what order a group of objects works together. 
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/sequence%20diagram.png)
 
-## Component Diagram
+## Development View ( Component Diagram)
 ![](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Ntiyiso/component.png)
 

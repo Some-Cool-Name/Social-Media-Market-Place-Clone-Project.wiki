@@ -22,10 +22,17 @@
 
 ![sprint2meet_2](https://user-images.githubusercontent.com/65238369/117663975-85593880-b1a1-11eb-9de6-a4c0fcddcd83.png)  
 
-## Sprint 3 Meetings  
+## Sprint 2 Meetings  
 ![sprint3meet_](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/s3.png)  
 
 ## Sprint 2 Project Demo Feedback  
 ![ProjectReview](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/Datumza-2/designs/s3a.png)
+
+## Sprint 3 Meetings
+
+![Screenshot from 2021-05-24 14-21-54](https://user-images.githubusercontent.com/65238369/119347523-edc51100-bc9b-11eb-8d27-40a55f4c0745.png)
+![Screenshot from 2021-05-24 14-22-09](https://user-images.githubusercontent.com/65238369/119347525-ef8ed480-bc9b-11eb-8aae-b9cfff8a09b7.png)
+![Screenshot from 2021-05-24 14-22-33](https://user-images.githubusercontent.com/65238369/119347531-f0c00180-bc9b-11eb-8791-22b66ae25150.png)
+
 
 

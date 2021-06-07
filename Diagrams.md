@@ -18,7 +18,7 @@ This shows the physical parts involved in our application.
 Describes the structure of our classes and their relationships to each other.
 The describes classes below are independent of each other.
 
-![WhatsApp Image 2021-05-10 at 09 27 26](https://user-images.githubusercontent.com/65238369/117622255-bd955280-b172-11eb-810e-c36227c87fef.jpeg)
+![Untitled Diagram](https://user-images.githubusercontent.com/65238369/121018919-3b16a780-c79f-11eb-9bdf-22c92090013c.png)
 
 ## Logical View - (State Diagram)
 Describes the different types of states in which the app can be in.

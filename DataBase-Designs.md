@@ -1,1 +1,1 @@
-![Screenshot from 2021-04-11 18-49-36](Database/ERD diagrams/ERD Diagrams.png)
+![Screenshot from 2021-04-11 18-49-36](https://github.com/Some-Cool-Name/Social-Media-Market-Place-Clone-Project/blob/master/Database/ERD%20diagrams/ERD%20Diagrams.png)

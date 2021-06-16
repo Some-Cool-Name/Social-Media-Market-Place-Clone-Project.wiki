@@ -29,7 +29,7 @@ Describes the different types of states in which the app can be in.
 
 These diagrams show us how the process followed by our system to complete a certain user story eg (login). 
 
-![Process Flow Diagram](https://user-images.githubusercontent.com/65238369/119264936-45547580-bbe5-11eb-86a2-8250a818ee9c.png)
+![Process Flow Diagram(1)](https://user-images.githubusercontent.com/65238369/122259421-7701e900-ced2-11eb-948e-3c56dca58c67.png)
 
 ## Sequence Diagram 
 A sequence diagram describes how, and in what order a group of objects works together. 

@@ -46,7 +46,8 @@
 ### Sprint Review
 ![sprint_review](https://user-images.githubusercontent.com/65238369/120990915-64283f80-c781-11eb-8b83-0017ef391a2e.png)
 
+### Final Presentation Meetings
 
 
-
-
+![Screenshot from 2021-06-16 19-36-01](https://user-images.githubusercontent.com/65238369/122267219-ec71b780-ceda-11eb-8420-d130cb1c45c8.png)
+![Screenshot from 2021-06-16 19-03-42](https://user-images.githubusercontent.com/65238369/122267213-eb408a80-ceda-11eb-99cd-263cac6a8007.png)

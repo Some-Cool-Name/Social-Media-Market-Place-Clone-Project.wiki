@@ -23,7 +23,7 @@ The describes classes below are independent of each other.
 ## Logical View - (State Diagram)
 Describes the different types of states in which the app can be in.
 
-![State Diagram](https://user-images.githubusercontent.com/65238369/119255584-e549d900-bbbc-11eb-9db0-fa65a11d77f1.png)
+![State Diagram(1)](https://user-images.githubusercontent.com/65238369/122258812-c5fb4e80-ced1-11eb-921e-4254462cd29c.png)
 
 ## Process View ( Activity Diagram )
 

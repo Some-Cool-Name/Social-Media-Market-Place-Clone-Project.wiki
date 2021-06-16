@@ -1,1 +1,1 @@
-![Screenshot from 2021-04-11 18-49-36](Database/ERD diagrams/ERD Diagrams.pdf)
+![Screenshot from 2021-04-11 18-49-36](Database/ERD diagrams/ERD Diagrams.png)
